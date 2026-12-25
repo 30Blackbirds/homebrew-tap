@@ -3,9 +3,10 @@
 Install [open mdHaus](https://github.com/30Blackbirds/mdhaus):
 
 ```bash
-brew tap klanghaus/tap
-brew install --cask open-mdhaus
+brew install --cask klanghaus/tap/open-mdhaus
 ```
+
+Use the full name. Homebrew refuses the short name from a tap it does not trust yet.
 
 Upgrade:
 

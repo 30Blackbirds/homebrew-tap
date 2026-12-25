@@ -10,14 +10,12 @@ cask "open-mdhaus" do
   on_arm do
     sha256 "3d6e7cacb832bbc033df24bb72607fca0c26177ad30d3c692f28f725278083b7"
 
-    url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_aarch64.dmg",
-        verified: "github.com/30Blackbirds/mdhaus/"
+    url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_aarch64.dmg"
   end
   on_intel do
     sha256 "e72d37abbf38215bc7dbe7399c68caaa68dbe2715d35b8eb626d1e8c0fdbe11b"
 
-    url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_x64.dmg",
-        verified: "github.com/30Blackbirds/mdhaus/"
+    url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_x64.dmg"
   end
 
   name "open mdHaus"

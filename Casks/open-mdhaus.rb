@@ -5,15 +5,15 @@
 # in github.com/30Blackbirds/mdhaus.
 
 cask "open-mdhaus" do
-  version "0.2.0"
+  version "0.3.0"
 
   on_arm do
-    sha256 "3d6e7cacb832bbc033df24bb72607fca0c26177ad30d3c692f28f725278083b7"
+    sha256 "c7773026d71f82337c1eddc60d68ab5878894ed9429907871a591e9ba8bab89f"
 
     url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "e72d37abbf38215bc7dbe7399c68caaa68dbe2715d35b8eb626d1e8c0fdbe11b"
+    sha256 "3f09c84a4edeff3ddaee3f5af93da1c28da4f9fdb6a64b2c369adc8099a67301"
 
     url "https://github.com/30Blackbirds/mdhaus/releases/download/v#{version}/open.mdHaus_#{version}_x64.dmg"
   end

@@ -1,9 +1,9 @@
-# KlangHaus Homebrew Tap
+# 30blackbirds Homebrew tap
 
 Install [open mdHaus](https://github.com/30Blackbirds/mdhaus):
 
 ```bash
-brew install --cask klanghaus/tap/open-mdhaus
+brew install --cask 30blackbirds/tap/open-mdhaus
 ```
 
 Use the full name. Homebrew refuses the short name from a tap it does not trust yet.

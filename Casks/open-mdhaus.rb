@@ -1,5 +1,5 @@
 # Homebrew cask for open mdHaus.
-# Install: brew install --cask klanghaus/tap/open-mdhaus
+# Install: brew install --cask 30blackbirds/tap/open-mdhaus
 #
 # After a GitHub release, update version and sha256 with scripts/update-cask-sha.sh
 # in github.com/30Blackbirds/mdhaus.
@@ -27,10 +27,16 @@ cask "open-mdhaus" do
   app "open mdHaus.app"
 
   zap trash: [
+    "~/Library/Application Support/com.30blackbirds.open-mdhaus",
     "~/Library/Application Support/com.klanghaus.open-mdhaus",
+    "~/Library/Caches/com.30blackbirds.open-mdhaus",
     "~/Library/Caches/com.klanghaus.open-mdhaus",
+    "~/Library/Preferences/com.30blackbirds.open-mdhaus.plist",
     "~/Library/Preferences/com.klanghaus.open-mdhaus.plist",
+    "~/Library/Saved Application State/com.30blackbirds.open-mdhaus.savedState",
     "~/Library/Saved Application State/com.klanghaus.open-mdhaus.savedState",
+    "~/Library/WebKit/com.30blackbirds.open-mdhaus",
+    "~/Library/WebKit/com.klanghaus.open-mdhaus",
   ]
 
   caveats <<~EOS
